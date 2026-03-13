@@ -151,8 +151,6 @@ The companion article provides a detailed, non-code walkthrough of these concept
 **Dr. Anish Roychowdhury**  
 AI Educator & Practitioner | Published Poet (*Gin and Ginger*)
 
-- LinkedIn: [linkedin.com/in/anishroychowdhury](https://www.linkedin.com/in/anishroychowdhury/)
-- GitHub: [github.com/anishroychowdhury](https://github.com/anishroychowdhury)
 
 ---
 
